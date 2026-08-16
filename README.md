@@ -1,3 +1,5 @@
+
+
 ZTRACER
 =======
 
@@ -18,6 +20,7 @@ Installation instructions for Linux, OSX and Windows are available in the "insta
 
 * To produce a trace, run:
 
+        cd src
         ./ZTracer.sh ls
 
 * Output should be in "run.trace.$pid" - you can translate this into a more human-readable 
@@ -25,4 +28,3 @@ Installation instructions for Linux, OSX and Windows are available in the "insta
 
         ./tools/dump_trace.py run.trace > run.trace.txt
         less run.trace.txt
-
